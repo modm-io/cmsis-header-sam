@@ -19,7 +19,7 @@
  *
  */
 
-/* file generated from device description file (ATDF) version 2025-07-21T07:56:48Z */
+/* file generated from device description file (ATDF) version 2026-06-26T08:36:19Z */
 #ifndef _SAMS70_USART2_INSTANCE_
 #define _SAMS70_USART2_INSTANCE_
 

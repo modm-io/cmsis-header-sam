@@ -19,7 +19,7 @@
  *
  */
 
-/*  file generated from device description file (ATDF) version 2025-07-21T07:56:41Z  */
+/*  file generated from device description file (ATDF) version 2026-06-26T08:36:01Z  */
 #ifndef _sams70n21b_GPIO_H_
 #define _sams70n21b_GPIO_H_
 

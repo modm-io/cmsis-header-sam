@@ -18,7 +18,7 @@ Here is the list of the current device header version and release date:
 - [SAML21: v3.8.229 created 26-August-2025](https://packs.download.microchip.com/Microchip.SAML21_DFP.3.8.229.atpack)
 - [SAMG: v3.10.223 created 21-April-2026](https://packs.download.microchip.com/Microchip.SAMG_DFP.3.10.223.atpack)
 - [SAME70: v4.13.292 created 31-January-2026](https://packs.download.microchip.com/Microchip.SAME70_DFP.4.13.292.atpack)
-- [SAMS70: v4.12.234 created 31-January-2026](https://packs.download.microchip.com/Microchip.SAMS70_DFP.4.12.234.atpack)
+- [SAMS70: v4.13.247 created 09-September-2026](https://packs.download.microchip.com/Microchip.SAMS70_DFP.4.13.247.atpack)
 - [SAMV70: v4.12.233 created 31-January-2026](https://packs.download.microchip.com/Microchip.SAMV70_DFP.4.12.233.atpack)
 - [SAMV71: v4.14.274 created 11-November-2026](https://packs.download.microchip.com/Microchip.SAMV71_DFP.4.14.274.atpack)
 
