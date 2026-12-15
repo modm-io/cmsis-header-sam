@@ -19,7 +19,7 @@
  *
  */
 
-/* file generated from device description file (ATDF) version 2025-07-21T07:56:16Z */
+/* file generated from device description file (ATDF) version 2026-06-26T08:35:03Z */
 #ifndef _SAME70_RTT_INSTANCE_
 #define _SAME70_RTT_INSTANCE_
 

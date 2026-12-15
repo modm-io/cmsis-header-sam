@@ -19,7 +19,7 @@
  *
  */
 
-/*  file generated from device description file (ATDF) version 2025-07-21T07:56:07Z  */
+/*  file generated from device description file (ATDF) version 2026-06-26T08:34:41Z  */
 #ifndef _same70n19b_GPIO_H_
 #define _same70n19b_GPIO_H_
 
